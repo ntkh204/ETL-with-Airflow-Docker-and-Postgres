@@ -1,0 +1,10 @@
+regex
+requests
+pandas
+beautifulsoup4
+apache-airflow==3.0.5
+apache-airflow-providers-postgres==6.2.3
+apache-airflow-providers-common-sql==1.26.0
+psycopg2-binary==2.9.9
+SQLAlchemy
+pendulum
